@@ -60,7 +60,7 @@
         </div>
     </nav>
     <div class="shelfs">
-        <div class="firstshelf">
+        <div class="firstshelf" id="firstshelf">
             <div class="innertop">
                 <div class="icon">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"
@@ -90,6 +90,96 @@
                     <div class="bottom-left">
                         <h6>Stock level: </h6>
                         <h6 id="Status-of-stock" style="margin: 0 0 0 0.3rem;">Normal</h6>
+                    </div>
+                </div>
+                <div class="rightcorner">
+                    <div class="status-of-stock-ok" id="status-of-stock-ok">
+                        <div class="tickmark">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00ff5e"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <div class="ok-word">
+                            <h5>OK</h5>
+                        </div>
+                    </div>
+                    <div class="status-of-stock-low" id="status-of-stock-low">
+                        <div class="warning">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ff0000"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z">
+                                </path>
+                                <line x1="12" y1="9" x2="12" y2="13"></line>
+                                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                            </svg>
+                        </div>
+                        <div class="low-word">
+                            <h5>LOW STOCK</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="secondshelf" id="secondshelf">
+            <div class="inntertop1">
+                <div class="icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <!-- Left & Right Rack Posts -->
+                        <line x1="4" y1="3" x2="4" y2="21"></line>
+                        <line x1="20" y1="3" x2="20" y2="21"></line>
+                        <!-- Top & Bottom Shelves -->
+                        <line x1="4" y1="10" x2="20" y2="10"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                        <!-- Box on Top Shelf (Right) -->
+                        <rect x="13" y="5" width="5" height="5" rx="0.5"></rect>
+                        <!-- Box on Bottom Shelf (Left) -->
+                        <rect x="6" y="13" width="5" height="5" rx="0.5"></rect>
+                    </svg>
+                </div>
+                <div class="shelfnumnber">
+                    <p>SHELF 1(MIDDLE RACK)</p>
+                </div>
+            </div>
+            <div class="innerbottom1">
+                <div class="leftcorner1">
+                    <div class="topleft1">
+                        <h2 class="items1" id="items1">20</h2>
+                        <h2>Items Left</h2>
+                    </div>
+                    <div class="bottomleft1">
+                        <h6>Stock Level</h6>
+                        <h6 class="low-status" id="low-status" style="margin: 0 0 0 0.3rem;">Low</h6>
+                    </div>
+                </div>
+                <div class="rightcorner1">
+                    <div class="status-of-stock-ok1" id="status-of-stock-ok1">
+                        <div class="tickmark1">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00ff5e"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <div class="ok-word1">
+                            <h5>OK</h5>
+                        </div>
+                    </div>
+                    <div class="status-of-stock-low1" id="status-of-stock-low1">
+                        <div class="warning1">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ff0000"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z">
+                                </path>
+                                <line x1="12" y1="9" x2="12" y2="13"></line>
+                                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                            </svg>
+                        </div>
+                        <div class="low-word1">
+                            <h5>LOW STOCK</h5>
+                        </div>
                     </div>
                 </div>
             </div>
