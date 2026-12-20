@@ -185,4 +185,56 @@ html {
     margin: 0 1rem 0 0;
 }
 
-.shelfname1 {}
+.shelfname1 {
+    font-size: 0.95rem;
+    font-weight: 400;
+    opacity: 0.5;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.topleft {
+    display: flex;
+    align-items: center;
+    justify-self: flex-start;
+    width: 100%;
+    height: 100%;
+    color: #ffffff;
+
+}
+
+.item-count {
+    margin: 0 0.4rem 0 0;
+}
+
+.innerbottom {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.leftcorner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.bottom-left {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 0.3rem 0 0 0;
+}
+
+
+.bottom-left h6 {
+    color: #ffffff;
+    opacity: 0.5;
+    font-size: 0.75rem;
+
+}
