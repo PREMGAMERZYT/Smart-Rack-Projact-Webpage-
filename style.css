@@ -47,15 +47,66 @@ html {
     opacity: 0.5;
 }
 
-.connextion-status {
+.connextion-status-online {
     background-color: #16a34a;
     width: 3rem;
     height: 1.5rem;
     border-radius: 0.6rem;
     box-shadow: 0 0 25px 5px rgba(22, 163, 74, 0.7);
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.connextion-status-offline {
+    background-color: #a31616;
+    width: 6rem;
+    height: 1.5rem;
+    border-radius: 0.6rem;
+    box-shadow: 0 0 25px 5px rgba(163, 22, 22, 0.7);
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+.connextion-status-offline:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.dot2 {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: #ff0000;
+}
+
+.inner-left1 {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin: 0 0.5rem 0 0; */
+}
+
+.innerright1 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin: 0 0 0 0.2rem; */
+}
+
+.inner-status-text1 {
+    width: 7%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
 }
 
 .right {
@@ -75,7 +126,7 @@ html {
     align-items: center;
 }
 
-.innerleft {
+.innerright {
     width: 50%;
     height: 100%;
     display: flex;
@@ -126,12 +177,12 @@ html {
     display: flex;
     justify-content: flex-start;
     align-items: center;
+    width: 100%;
+    height: 20%;
 }
 
 .icon {
     margin: 0 1rem 0 0;
 }
 
-.shelfname1 {
-    
-}
+.shelfname1 {}
