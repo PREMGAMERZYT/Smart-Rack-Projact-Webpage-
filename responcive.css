@@ -1,0 +1,480 @@
+/* =========================================================
+   BASE RESPONSIVE FIXES (Applies to all screen sizes)
+   ========================================================= */
+html,
+body {
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+.navbar {
+    padding: 0 1.25rem;
+    justify-content: space-between;
+}
+
+.left,
+.right {
+    width: auto;
+    margin: 0;
+}
+
+.shelfs {
+    height: auto;
+    min-height: calc(100vh - 4rem);
+    padding: 2rem 1rem;
+    gap: 1.5rem;
+}
+
+.firstshelf,
+.secondshelf,
+.thiredshelf {
+    height: auto;
+    min-height: 8rem;
+    margin: 0;
+    /* Handled cleanly by .shelfs gap */
+}
+
+.innertop,
+.inntertop1,
+.inntertop2 {
+    height: auto;
+    margin-bottom: 0.65rem;
+}
+
+.innerbottom,
+.innerbottom1,
+.innerbottom2 {
+    height: auto;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.leftcorner,
+.leftcorner1,
+.leftcorner2 {
+    width: auto;
+    flex: 1;
+}
+
+.rightcorner,
+.rightcorner1,
+.rightcorner2 {
+    width: auto;
+    flex-shrink: 0;
+}
+
+/* Prevent badge text clipping across devices */
+.connextion-status-online,
+.connextion-status-offline {
+    width: auto;
+    padding: 0.25rem 0.75rem;
+    gap: 0.45rem;
+    white-space: nowrap;
+}
+
+.inner-left,
+.innerright,
+.inner-status-text,
+.inner-left1,
+.innerright1,
+.inner-status-text1 {
+    width: auto;
+    height: auto;
+    margin: 0;
+}
+
+.status-of-stock-ok,
+.status-of-stock-ok1,
+.status-of-stock-ok2,
+.status-of-stock-low,
+.status-of-stock-low1,
+.status-of-stock-low2 {
+    width: auto;
+    height: auto;
+    padding: 0.4rem 0.85rem;
+    gap: 0.4rem;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.tickmark,
+.tickmark1,
+.tickmark2,
+.ok-word,
+.ok-word1,
+.ok-word2,
+.warning,
+.warning1,
+.warning2,
+.low-word,
+.low-word1,
+.low-word2 {
+    width: auto;
+    height: auto;
+    margin: 0;
+}
+
+/* Fix modal centering on all viewports */
+.modal-overlay {
+    left: 0;
+    right: 0;
+    padding: 1rem;
+}
+
+.modal-box {
+    width: 100%;
+    max-width: 340px;
+}
+
+
+/* =========================================================
+   1. TABLETS (769px – 1024px)
+   ========================================================= */
+@media (max-width: 1024px) and (min-width: 769px) {
+
+    .firstshelf,
+    .secondshelf,
+    .thiredshelf {
+        width: 82%;
+        max-width: 760px;
+        padding: 1.25rem 1.5rem;
+    }
+
+    .topleft h2,
+    .topleft1 h2,
+    .topleft2 h2 {
+        font-size: 1.6rem;
+    }
+}
+
+
+/* =========================================================
+   2. MOBILE / ANDROID PHONES (Up to 768px)
+   ========================================================= */
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+        min-height: 4rem;
+        padding: 0.75rem 1rem;
+        flex-wrap: wrap;
+        gap: 0.65rem;
+    }
+
+    .left,
+    .right {
+        height: auto;
+    }
+
+    .Server {
+        margin: 0;
+        width: 26px;
+        height: 26px;
+        flex-shrink: 0;
+    }
+
+    .name {
+        margin-left: 0.65rem;
+        font-size: 1rem;
+    }
+
+    .subtitel {
+        font-size: 0.8rem;
+    }
+
+    .nav-manager-btn {
+        margin-right: 0.5rem;
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+
+    .shelfs {
+        min-height: calc(100vh - 5rem);
+        padding: 1.25rem 0.85rem;
+        justify-content: flex-start;
+        gap: 1rem;
+    }
+
+    .firstshelf,
+    .secondshelf,
+    .thiredshelf {
+        width: 100%;
+        min-height: auto;
+        padding: 1rem;
+        border-radius: 0.85rem;
+    }
+
+    .shelfname1,
+    .shelfnumnber,
+    .shelfnumnber2 {
+        font-size: 0.82rem;
+    }
+
+    .topleft h2,
+    .topleft1 h2,
+    .topleft2 h2 {
+        font-size: 1.3rem;
+    }
+
+    /* Prevents iOS/Android auto-zoom on password input */
+    .modal-box input {
+        font-size: 16px;
+    }
+}
+
+
+/* =========================================================
+   3. SMALL ANDROID PHONES (Up to 480px)
+   ========================================================= */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 0.65rem 0.75rem;
+    }
+
+    .right {
+        width: 100%;
+        justify-content: space-between;
+        padding-top: 0.45rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-manager-btn {
+        margin-right: 0;
+        flex: 1;
+        max-width: 140px;
+        text-align: center;
+    }
+
+    .innerbottom,
+    .innerbottom1,
+    .innerbottom2 {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .topleft h2,
+    .topleft1 h2,
+    .topleft2 h2 {
+        font-size: 1.15rem;
+    }
+
+    .status-of-stock-ok,
+    .status-of-stock-ok1,
+    .status-of-stock-ok2,
+    .status-of-stock-low,
+    .status-of-stock-low1,
+    .status-of-stock-low2 {
+        padding: 0.3rem 0.65rem;
+        font-size: 0.8rem;
+    }
+
+    .tickmark svg,
+    .tickmark1 svg,
+    .tickmark2 svg,
+    .warning svg,
+    .warning1 svg,
+    .warning2 svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .modal-box {
+        padding: 18px;
+    }
+}
+
+
+/* =========================================================
+   4. LANDSCAPE PHONES (Short viewport height)
+   ========================================================= */
+@media (max-height: 500px) and (orientation: landscape) {
+    .shelfs {
+        justify-content: flex-start;
+        padding: 1rem;
+    }
+
+    .firstshelf,
+    .secondshelf,
+    .thiredshelf {
+        width: 85%;
+    }
+}
+
+
+/* =========================================================
+   5. LAPTOPS & STANDARD DESKTOPS (1025px – 1599px)
+   ========================================================= */
+@media (min-width: 1025px) and (max-width: 1599px) {
+
+    .firstshelf,
+    .secondshelf,
+    .thiredshelf {
+        width: 62%;
+        max-width: 900px;
+        padding: 1.25rem 1.5rem;
+    }
+}
+
+
+/* =========================================================
+   6. LARGE MONITORS & SMART TVs (1600px and up)
+   ========================================================= */
+@media (min-width: 1600px) {
+    .navbar {
+        height: 5.25rem;
+        padding: 0 2.5rem;
+    }
+
+    .Server {
+        width: 40px;
+        height: 40px;
+    }
+
+    .name {
+        font-size: 1.5rem;
+    }
+
+    .subtitel {
+        font-size: 1.1rem;
+    }
+
+    .nav-manager-btn {
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 10px;
+        margin-right: 1.5rem;
+    }
+
+    .connextion-status-online,
+    .connextion-status-offline {
+        padding: 0.45rem 1.1rem;
+        border-radius: 0.8rem;
+        font-size: 1.1rem;
+    }
+
+    .dot,
+    .dot2 {
+        width: 0.7rem;
+        height: 0.7rem;
+    }
+
+    .shelfs {
+        min-height: calc(100vh - 5.25rem);
+        gap: 2rem;
+        padding: 2.5rem;
+    }
+
+    .firstshelf,
+    .secondshelf,
+    .thiredshelf {
+        width: 65%;
+        max-width: 1200px;
+        min-height: 11rem;
+        padding: 1.75rem 2.25rem;
+        border-radius: 1.25rem;
+    }
+
+    .icon svg {
+        width: 26px;
+        height: 26px;
+    }
+
+    .shelfname1,
+    .shelfnumnber,
+    .shelfnumnber2 {
+        font-size: 1.2rem;
+    }
+
+    .topleft h2,
+    .topleft1 h2,
+    .topleft2 h2 {
+        font-size: 2.25rem;
+    }
+
+    .bottom-left h6,
+    .bottomleft1 h6,
+    .bottomleft2 h6 {
+        font-size: 1.05rem;
+    }
+
+    .status-of-stock-ok,
+    .status-of-stock-ok1,
+    .status-of-stock-ok2,
+    .status-of-stock-low,
+    .status-of-stock-low1,
+    .status-of-stock-low2 {
+        padding: 0.65rem 1.35rem;
+        font-size: 1.15rem;
+    }
+
+    .modal-box {
+        max-width: 440px;
+        padding: 32px;
+    }
+
+    .modal-box h3 {
+        font-size: 22px;
+    }
+
+    .modal-box p,
+    .modal-box input,
+    .btn-cancel,
+    .btn-submit {
+        font-size: 16px;
+    }
+}
+
+
+/* =========================================================
+   7. 4K TVs / WAREHOUSE WALL DISPLAYS (2200px and up)
+   ========================================================= */
+@media (min-width: 2200px) {
+    .navbar {
+        height: 6.5rem;
+        padding: 0 3.5rem;
+    }
+
+    .name {
+        font-size: 1.9rem;
+    }
+
+    .shelfs {
+        min-height: calc(100vh - 6.5rem);
+        gap: 2.5rem;
+    }
+
+    .firstshelf,
+    .secondshelf,
+    .thiredshelf {
+        max-width: 1550px;
+        min-height: 13.5rem;
+        padding: 2.25rem 3rem;
+    }
+
+    .shelfname1,
+    .shelfnumnber,
+    .shelfnumnber2 {
+        font-size: 1.45rem;
+    }
+
+    .topleft h2,
+    .topleft1 h2,
+    .topleft2 h2 {
+        font-size: 3rem;
+    }
+
+    .bottom-left h6,
+    .bottomleft1 h6,
+    .bottomleft2 h6 {
+        font-size: 1.3rem;
+    }
+
+    .status-of-stock-ok,
+    .status-of-stock-ok1,
+    .status-of-stock-ok2,
+    .status-of-stock-low,
+    .status-of-stock-low1,
+    .status-of-stock-low2 {
+        padding: 0.85rem 1.75rem;
+        font-size: 1.45rem;
+    }
+}

@@ -117,6 +117,24 @@ html {
     margin: 0 1rem 0 0;
 }
 
+.nav-manager-btn {
+    background-color: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin: 0 1rem 0 0;
+}
+
+.nav-manager-btn:hover {
+    background-color: rgba(56, 189, 248, 0.22);
+}
+
 .inner-left {
     width: 25%;
     height: 100%;
@@ -586,3 +604,91 @@ html {
     align-items: center;
     margin: 0 0.3rem 0 0;
 }
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(11, 15, 25, 0.8);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-box {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+    width: 320px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    color: #fbfafc;
+    font-family: 'Inter', sans-serif;
+}
+
+.modal-box h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+.modal-box p {
+    margin: 0 0 16px;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.modal-box input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: #0f172a;
+    color: #f8fafc;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.modal-box input:focus {
+    border-color: #38bdf8;
+}
+
+.modal-error {
+    color: #f87171 !important;
+    font-size: 12px !important;
+    margin-top: 8px !important;
+    margin-bottom: 0 !important;
+}
+
+.modal-action {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.btn-cancel,
+.btn-submit {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-cancel {
+    background: #334155;
+    color: #cbd5e1;
+}
+
+.btn-submit {
+    background: #0ea5e9;
+    color: #ffffff;
+}
+
+/* manager section styling */

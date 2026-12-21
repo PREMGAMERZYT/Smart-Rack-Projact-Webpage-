@@ -2,6 +2,44 @@ const client = mqtt.connect("wss://mqtt-dashboard.com:8884/mqtt");
 const online = document.querySelector(".connextion-status-online");
 const offline = document.querySelector(".connextion-status-offline");
 
+const MANNAGER_PASSWORD = "Prem2563";
+
+const managerBtn = document.getElementById("manager-btn");
+const passwordModal = document.getElementById("password-modal");
+const passwordInput = document.getElementById("manager-password-input");
+const passwordError = document.getElementById("password-error");
+const cancelBtn = document.getElementById("cancel-modal-btn");
+const submitBtn = document.getElementById("submit-password-btn");
+
+managerBtn.addEventListener("click", function () {
+    passwordModal.style.display = "flex";
+    passwordInput.value = "";
+    passwordError.style.display = "none";
+    passwordInput.focus();
+});
+
+cancelBtn.addEventListener("click", function () {
+    passwordModal.style.display = "none";
+});
+
+function checkpassword() {
+    if (passwordInput.value === MANNAGER_PASSWORD) {
+        passwordModal.style.display = "none";
+        window.location.href = "manager.html";
+    } else {
+        passwordError.style.display = "block";
+        passwordInput.value = "";
+    }
+}
+
+submitBtn.addEventListener("click", checkpassword);
+
+passwordInput.addEventListener("keypress", function (e) {
+    if (e.key === "Enter") {
+        checkpassword();
+    }
+});
+
 
 
 client.on("connect", function () {

@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responcive.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -32,6 +33,7 @@
             </div>
         </div>
         <div class="right">
+            <button id="manager-btn" class="nav-manager-btn">Manager View</button>
             <div class="connextion-status-online">
                 <div class="inner-left">
 
@@ -244,6 +246,20 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal-overlay" id="password-modal" style="display: none;">
+        <div class="modal-box">
+            <h3>Manager Access</h3>
+            <p>Enter password to open Manager Controls</p>
+            <input type="password" id="manager-password-input" placeholder="Enter password..." />
+            <p id="password-error" class="modal-error" style="display: none;">Incorrect password. Try again.</p>
+            <div class="modal-action">
+                <button id="cancel-modal-btn" class="btn-cancel">Cancle</button>
+                <button id="submit-password-btn" class="btn-submit">Unlock</button>
             </div>
         </div>
     </div>
