@@ -448,3 +448,141 @@ html {
     align-items: center;
     margin: 0 0.3rem 0 0;
 }
+
+.thiredshelf {
+    width: 60%;
+    height: 8rem;
+    border-radius: 1rem;
+    border: 2px solid #303742;
+    background-color: #1e293b;
+    padding: 1rem;
+    margin: 1.5rem 0 0 0;
+}
+
+.inntertop2 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    height: 20%;
+}
+
+.shelfnumnber2 {
+    font-size: 0.95rem;
+    font-weight: 400;
+    opacity: 0.5;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.innerbottom2 {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.leftcorner2 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.topleft2 {
+    display: flex;
+    align-items: center;
+    justify-self: flex-start;
+    width: 100%;
+    height: 100%;
+    color: #ffffff;
+}
+
+.items2 {
+    margin: 0 0.4rem 0 0;
+}
+
+.bottomleft2 {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 0.3rem 0 0 0;
+}
+
+.bottomleft2 h6 {
+    color: #ffffff;
+    opacity: 0.5;
+    font-size: 0.75rem;
+}
+
+.rightcorner2 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.status-of-stock-ok2 {
+    width: 4rem;
+    height: 2rem;
+    background-color: #1c994a;
+    border-radius: 1rem;
+    opacity: 0.6;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.tickmark2 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 2;
+}
+
+.ok-word2 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: #00ff5e;
+}
+
+.status-of-stock-low2 {
+    width: 8rem;
+    height: 2rem;
+    background-color: #6b2b2b;
+    border-radius: 2rem;
+    border: 2px solid red;
+    margin: 0.5rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.warning2 {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.low-word2 {
+    color: red;
+    width: 70%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0.3rem 0 0;
+}

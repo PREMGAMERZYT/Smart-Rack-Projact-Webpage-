@@ -9,6 +9,7 @@ client.on("connect", function () {
     offline.style.display = "none";
     client.subscribe("smartrack_prem/shelf1/weight");
     client.subscribe("smartrack_prem/test");
+    client.subscribe("smartrack_shelf3");
 
 })
 
@@ -38,6 +39,7 @@ client.on("message", function (topic, payload) {
         } else {
             document.getElementById("Status-of-stock").innerText = "Full";
             document.getElementById("status-of-stock-low").style.display = "none";
+            document.getElementById("status-of-stock-ok").style.display = "flex";
             document.getElementById("firstshelf").style.border = "2px solid #303742";
         }
     }
@@ -56,7 +58,28 @@ client.on("message", function (topic, payload) {
         } else {
             document.getElementById("low-status").innerText = "Full";
             document.getElementById("status-of-stock-low1").style.display = "none";
+            document.getElementById("status-of-stock-ok").style.display = "flex";
             document.getElementById("secondshelf").style.border = "2px solid #303742";
+        }
+    }
+
+    if (topic === "smartrack_shelf3") {
+        document.getElementById("items2").innerText = msg;
+        if (msg <= 100) {
+            document.getElementById("low-status2").innerText = "LOW";
+            document.getElementById("status-of-stock-ok2").style.display = "none";
+            document.getElementById("status-of-stock-low2").style.display = "flex";
+            document.getElementById("thiredshelf").style.border = "2px solid red";
+        } else if (msg <= 400 && msg > 100) {
+            document.getElementById("low-status2").innerText = "Normal";
+            document.getElementById("status-of-stock-ok2").style.display = "flex";
+            document.getElementById("status-of-stock-low2").style.display = "none";
+            document.getElementById("thiredshelf").style.border = "2px solid #303742";
+        } else {
+            document.getElementById("low-status2").innerText = "Full";
+            document.getElementById("status-of-stock-low2").style.display = "none";
+            document.getElementById("status-of-stock-ok2").style.display = "flex";
+            document.getElementById("thiredshelf").style.border = "2px solid #303742";
         }
     }
 }) 
