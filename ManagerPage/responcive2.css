@@ -3,21 +3,21 @@ body {
   overflow-x: hidden;
 }
 
-.firstbox-secondrow,
-.secondbox-secondrow,
-.thiredbox-secondrow {
+body .firstbox-secondrow,
+body .secondbox-secondrow,
+body .thiredbox-secondrow {
   border: 2px solid #303742;
 }
 
-.inputbox-firstrow input:focus,
-.inputbox-secondrow1 input:focus,
-.inputbox-secondrow2 input:focus {
+body .inputbox-firstrow input:focus,
+body .inputbox-secondrow1 input:focus,
+body .inputbox-secondrow2 input:focus {
   outline: none;
   border-color: #29b6f6;
 }
 
 @media (max-width: 1024px) {
-  .firstrow {
+  body .firstrow {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     height: auto;
@@ -26,15 +26,16 @@ body {
     margin-top: 1.5rem;
   }
 
-  .firstbox,
-  .secondbox,
-  .thiredbox {
+  body .firstbox,
+  body .secondbox,
+  body .thiredbox {
     width: 100%;
     height: auto;
+    min-height: 0;
     padding: 1rem 1.25rem;
   }
 
-  .secondrow {
+  body .secondrow {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     height: auto;
@@ -42,250 +43,243 @@ body {
     padding: 1.5rem 1.25rem 2.5rem;
   }
 
-  .firstbox-secondrow,
-  .secondbox-secondrow,
-  .thiredbox-secondrow {
+  body .firstbox-secondrow,
+  body .secondbox-secondrow,
+  body .thiredbox-secondrow {
     width: 100%;
     height: auto;
+    min-height: 0;
     align-items: stretch;
   }
 }
 
 @media (max-width: 768px) {
-  .navbar {
+  body .navbar {
     height: auto;
     padding: 0.75rem 1rem;
     flex-wrap: wrap;
     gap: 0.75rem;
   }
 
-  .left,
-  .right {
+  body .left,
+  body .right {
     width: auto;
     height: auto;
     margin: 0;
   }
 
-  .left {
+  body .left {
     flex: 1;
     min-width: 180px;
   }
 
-  .Server {
+  body .Server {
     margin: 0;
     width: 26px;
     height: 26px;
   }
 
-  .name {
+  body .name {
     margin-left: 0.75rem;
     font-size: 1rem;
   }
 
-  .subtitel {
+  body .subtitel {
     font-size: 0.8rem;
   }
 
-  .nav-manager-btn {
+  body .nav-manager-btn {
     padding: 5px 10px;
     font-size: 12px;
     margin-right: 0.5rem;
   }
 
-  .firstrow {
+  body .firstrow {
     display: grid;
     grid-template-columns: 1fr;
     height: auto;
+    min-height: 0;
     padding: 0 1rem;
-    margin-top: 1rem;
+    margin: 1rem 0 0 0;
     gap: 0.75rem;
   }
 
-  .firstbox,
-  .secondbox,
-  .thiredbox {
+  body .firstbox,
+  body .secondbox,
+  body .thiredbox {
     width: 100%;
     height: auto;
+    min-height: 0;
     padding: 0.9rem 1.15rem;
   }
 
-  .top,
-  .top2,
-  .top-thiredbox {
+  body .top,
+  body .top2,
+  body .top-thiredbox {
     height: auto;
     justify-content: space-between;
   }
 
-  .left2,
-  .right2,
-  .left-second-shelf,
-  .right-secondbox,
-  .left-thiredbox {
+  body .left2,
+  body .right2,
+  body .left-second-shelf,
+  body .right-secondbox,
+  body .left-thiredbox {
     width: auto;
     height: auto;
     align-items: center;
   }
 
-  .bottom-firstbox,
-  .bottom-secondbox,
-  .bottom-thiredbox {
+  body .bottom-firstbox,
+  body .bottom-secondbox,
+  body .bottom-thiredbox {
     height: auto;
     margin-top: 0.5rem;
     font-size: 1.2rem;
   }
 
-  .secondrow {
+  body .secondrow {
     display: grid;
     grid-template-columns: 1fr;
     height: auto;
+    min-height: 0;
     padding: 1rem 1rem 2rem;
+    margin: 0;
     gap: 1rem;
   }
 
-  .firstbox-secondrow,
-  .secondbox-secondrow,
-  .thiredbox-secondrow {
+  body .firstbox-secondrow,
+  body .secondbox-secondrow,
+  body .thiredbox-secondrow {
     width: 100%;
     height: auto;
+    min-height: 0;
     padding: 1.1rem 1.15rem;
-    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
     align-items: stretch;
     gap: 1rem;
   }
 
-  .left-firstbox-secondrow,
-  .left-second-secondrow,
-  .left-thired-secondrow {
-    width: auto;
+  body .left-firstbox-secondrow,
+  body .left-second-secondrow,
+  body .left-thired-secondrow {
+    width: 100%;
     height: auto;
-    flex: 1;
     justify-content: flex-start;
     align-items: flex-start;
     gap: 0.45rem;
   }
 
-  .heading-top-firstbox-secondrow,
-  .heading-top-second-secondrow,
-  .heading-top-thired-secondrow {
+  body .heading-top-firstbox-secondrow,
+  body .heading-top-second-secondrow,
+  body .heading-top-thired-secondrow {
     height: auto;
   }
 
-  .grams-firstbox-secondrow,
-  .grams-second-secondrow,
-  .grams-thired-secondrow {
+  body .grams-firstbox-secondrow,
+  body .grams-second-secondrow,
+  body .grams-thired-secondrow {
+    width: 100%;
     height: auto;
-    gap: 0.35rem;
+    gap: 0.4rem;
   }
 
-  .grams-number,
-  .grams-number2,
-  .grams-number3,
-  .items-number,
-  .items-number2,
-  .items-number3,
-  .stock-status,
-  .stock-status1,
-  .stock-status2,
-  .stock-status3,
-  .stock-status4 {
+  body .grams-number,
+  body .grams-number2,
+  body .grams-number3,
+  body .items-number,
+  body .items-number2,
+  body .items-number3,
+  body .stock-status,
+  body .stock-status1,
+  body .stock-status2,
+  body .stock-status3,
+  body .stock-status4 {
+    width: 100%;
     height: auto;
     margin: 0;
   }
 
-  .Instock,
-  .Instock2,
-  .Instock3 {
+  body .Instock,
+  body .Instock2,
+  body .Instock3 {
     margin: 0.25rem 0 0 0;
   }
 
-  .right-firstbox-secondrow,
-  .right-second-secondrow,
-  .right-thired-secondrow {
-    width: auto;
+  body .right-firstbox-secondrow,
+  body .right-second-secondrow,
+  body .right-thired-secondrow {
+    width: 100%;
     height: auto;
-    align-items: flex-end;
+    align-items: stretch;
+    justify-content: flex-start;
   }
 
-  .settings,
-  .settings1,
-  .settings3 {
-    width: 10rem;
+  body .settings,
+  body .settings1,
+  body .settings3 {
+    width: 100%;
     height: auto;
-    padding: 0.8rem;
+    padding: 0.85rem;
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
   }
 
-  .top5,
-  .top6 {
+  body .top5,
+  body .settings1 .top2,
+  body .top6 {
     width: 100%;
     height: auto;
   }
 
-  .middle-firstbox-secondrow,
-  .middle-second-secondrow,
-  .middle-thired-secondrow {
+  body .middle-firstbox-secondrow,
+  body .middle-second-secondrow,
+  body .middle-thired-secondrow {
     width: 100%;
     height: auto;
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 0.55rem;
   }
 
-  .inputbox-firstrow,
-  .inputbox-secondrow1,
-  .inputbox-secondrow2,
-  .save-button-firstbox-secondrow-div,
-  .save-button-second-secondrow-div,
-  .save-button-thired-secondrow-div {
+  body .inputbox-firstrow,
+  body .inputbox-secondrow1,
+  body .inputbox-secondrow2,
+  body .save-button-firstbox-secondrow-div,
+  body .save-button-second-secondrow-div,
+  body .save-button-thired-secondrow-div {
     width: 100%;
     height: auto;
   }
 
-  .inputbox-firstrow input,
-  .inputbox-secondrow1 input,
-  .inputbox-secondrow2 input {
+  body .inputbox-firstrow input,
+  body .inputbox-secondrow1 input,
+  body .inputbox-secondrow2 input {
     width: 100%;
-    height: 2.25rem;
+    height: 2.35rem;
     padding: 0 0.75rem;
   }
 
-  .save-button-firstbox-secondrow,
-  .save-button-second-secondrow,
-  .save-button-thired-secondrow {
+  body .save-button-firstbox-secondrow,
+  body .save-button-second-secondrow,
+  body .save-button-thired-secondrow {
     width: 100%;
-    height: 2.25rem;
+    height: 2.35rem;
     margin: 0;
   }
 }
 
 @media (max-width: 480px) {
-  .navbar {
+  body .navbar {
     flex-direction: column;
     align-items: flex-start;
   }
 
-  .right {
+  body .right {
     width: 100%;
     justify-content: space-between;
-  }
-
-  .firstbox-secondrow,
-  .secondbox-secondrow,
-  .thiredbox-secondrow {
-    flex-direction: column;
-  }
-
-  .left-firstbox-secondrow,
-  .left-second-secondrow,
-  .left-thired-secondrow,
-  .right-firstbox-secondrow,
-  .right-second-secondrow,
-  .right-thired-secondrow,
-  .settings,
-  .settings1,
-  .settings3 {
-    width: 100%;
   }
 }
