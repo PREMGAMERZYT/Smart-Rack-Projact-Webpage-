@@ -1,0 +1,235 @@
+html,
+body {
+  overflow-x: hidden;
+}
+
+.firstbox-secondrow,
+.secondbox-secondrow,
+.thiredbox-secondrow {
+  border: 2px solid #303742;
+}
+
+.inputbox-firstrow input:focus,
+.inputbox-secondrow1 input:focus,
+.inputbox-secondrow2 input:focus {
+  outline: none;
+  border-color: #29b6f6;
+}
+
+@media (max-width: 1024px) {
+  .firstrow {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0 1.25rem;
+    margin-top: 1.5rem;
+  }
+
+  .firstbox,
+  .secondbox,
+  .thiredbox {
+    width: calc(33.33% - 0.7rem);
+    min-width: 220px;
+    flex: 1 1 220px;
+    height: auto;
+    min-height: 7.5rem;
+  }
+
+  .secondrow {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    padding: 1.5rem 1.25rem 2.5rem;
+  }
+
+  .firstbox-secondrow,
+  .secondbox-secondrow,
+  .thiredbox-secondrow {
+    width: calc(50% - 0.65rem);
+    min-width: 310px;
+    flex: 1 1 310px;
+    height: auto;
+    min-height: 15rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+    padding: 0.75rem 1rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .left,
+  .right {
+    width: auto;
+    height: auto;
+    margin: 0;
+  }
+
+  .left {
+    flex: 1;
+    min-width: 190px;
+  }
+
+  .Server {
+    margin: 0;
+    width: 26px;
+    height: 26px;
+  }
+
+  .name {
+    margin-left: 0.75rem;
+    font-size: 1rem;
+  }
+
+  .subtitel {
+    font-size: 0.8rem;
+  }
+
+  .nav-manager-btn {
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-right: 0.5rem;
+  }
+
+  .firstrow {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 1rem;
+    margin-top: 1.25rem;
+    gap: 0.85rem;
+  }
+
+  .firstbox,
+  .secondbox,
+  .thiredbox {
+    width: 100%;
+    height: auto;
+    min-height: 6.75rem;
+    padding: 1rem 1.25rem;
+  }
+
+  .secondrow {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.25rem 1rem 2rem;
+    gap: 1rem;
+  }
+
+  .firstbox-secondrow,
+  .secondbox-secondrow,
+  .thiredbox-secondrow {
+    width: 100%;
+    min-width: unset;
+    height: auto;
+    padding: 1.15rem 1.25rem;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .left-firstbox-secondrow,
+  .left-second-secondrow,
+  .left-thired-secondrow {
+    width: auto;
+    flex: 1;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .right-firstbox-secondrow,
+  .right-second-secondrow,
+  .right-thired-secondrow {
+    width: auto;
+    align-items: flex-end;
+  }
+
+  .settings,
+  .settings1,
+  .settings3 {
+    width: 9.75rem;
+    height: auto;
+    padding: 0.75rem;
+  }
+
+  .top5,
+  .top2,
+  .top6 {
+    width: 100%;
+  }
+
+  .grams-firstbox-secondrow,
+  .grams-second-secondrow,
+  .grams-thired-secondrow {
+    height: auto;
+    gap: 0.35rem;
+  }
+
+  .grams-number,
+  .grams-number2,
+  .grams-number3 {
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .firstbox-secondrow,
+  .secondbox-secondrow,
+  .thiredbox-secondrow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .left-firstbox-secondrow,
+  .left-second-secondrow,
+  .left-thired-secondrow,
+  .right-firstbox-secondrow,
+  .right-second-secondrow,
+  .right-thired-secondrow {
+    width: 100%;
+  }
+
+  .settings,
+  .settings1,
+  .settings3 {
+    width: 100%;
+    height: auto;
+  }
+
+  .inputbox-firstrow,
+  .inputbox-secondrow1,
+  .inputbox-secondrow2,
+  .save-button-firstbox-secondrow-div,
+  .save-button-second-secondrow-div,
+  .save-button-thired-secondrow-div {
+    height: auto;
+  }
+
+  .inputbox-firstrow input,
+  .inputbox-secondrow1 input,
+  .inputbox-secondrow2 input {
+    width: 100%;
+    height: 2.35rem;
+    margin-top: 0.4rem;
+  }
+
+  .save-button-firstbox-secondrow,
+  .save-button-second-secondrow,
+  .save-button-thired-secondrow {
+    width: 100%;
+    height: 2.35rem;
+    margin-top: 0.65rem;
+  }
+}

@@ -1,693 +1,679 @@
 * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
 }
 
-
 html {
-    background-color: #0f172a;
+  background-color: #0f172a;
 }
 
 .navbar {
-    width: 100%;
-    height: 4rem;
-    background-color: #1e293b;
-    display: flex;
-    justify-items: flex-start;
-    align-items: center;
+  width: 100%;
+  height: 4rem;
+  background-color: #1e293b;
+  display: flex;
+  justify-items: flex-start;
+  align-items: center;
 }
 
 .left {
-    width: 50%;
-    height: 4rem;
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    margin: 0 0 0 1rem;
+  width: 50%;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0 0 0 1rem;
 }
 
 .Server {
-    margin: 0 0 0 1rem;
+  margin: 0 0 0 1rem;
 }
 
 .name {
-    font-size: 1.125rem;
-    margin: 0 0 0 1.25rem;
-    color: #FFFFFF;
-
+  font-size: 1.125rem;
+  margin: 0 0 0 1.25rem;
+  color: #ffffff;
 }
 
 .subtitel {
-    font-size: 0.95rem;
-    font-weight: 400;
-    margin: 0.25rem 0 0 0;
-    opacity: 0.5;
+  font-size: 0.95rem;
+  font-weight: 400;
+  margin: 0.25rem 0 0 0;
+  opacity: 0.5;
 }
 
 .connextion-status-online {
-    background-color: #16a34a;
-    width: 3rem;
-    height: 1.5rem;
-    border-radius: 0.6rem;
-    box-shadow: 0 0 25px 5px rgba(22, 163, 74, 0.7);
-    display: none;
-    align-items: center;
-    justify-content: center;
-
+  background-color: #16a34a;
+  width: 3rem;
+  height: 1.5rem;
+  border-radius: 0.6rem;
+  box-shadow: 0 0 25px 5px rgba(22, 163, 74, 0.7);
+  display: none;
+  align-items: center;
+  justify-content: center;
 }
 
 .connextion-status-offline {
-    background-color: #a31616;
-    width: 6rem;
-    height: 1.5rem;
-    border-radius: 0.6rem;
-    box-shadow: 0 0 25px 5px rgba(163, 22, 22, 0.7);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  background-color: #a31616;
+  width: 6rem;
+  height: 1.5rem;
+  border-radius: 0.6rem;
+  box-shadow: 0 0 25px 5px rgba(163, 22, 22, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .connextion-status-offline:hover {
-    cursor: pointer;
-    transform: scale(1.05);
+  cursor: pointer;
+  transform: scale(1.05);
 }
 
 .dot2 {
-    width: 0.5rem;
-    height: 0.5rem;
-    border-radius: 50%;
-    background-color: #ff0000;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #ff0000;
 }
 
 .inner-left1 {
-    width: 25%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    /* margin: 0 0.5rem 0 0; */
+  width: 25%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* margin: 0 0.5rem 0 0; */
 }
 
 .innerright1 {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    /* margin: 0 0 0 0.2rem; */
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* margin: 0 0 0 0.2rem; */
 }
 
 .inner-status-text1 {
-    width: 7%;
-    height: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #ffffff;
+  width: 7%;
+  height: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
 }
 
 .right {
-    width: 50%;
-    height: 4rem;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    margin: 0 1rem 0 0;
+  width: 50%;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0 1rem 0 0;
 }
 
 .nav-manager-btn {
-    background-color: rgba(56, 189, 248, 0.12);
-    color: #38bdf8;
-    border: 1px solid rgba(56, 189, 248, 0.35);
-    padding: 6px 14px;
-    border-radius: 8px;
-    font-family: 'Inter', sans-serif;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    margin: 0 1rem 0 0;
+  background-color: rgba(56, 189, 248, 0.12);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin: 0 1rem 0 0;
 }
 
 .nav-manager-btn:hover {
-    background-color: rgba(56, 189, 248, 0.22);
+  background-color: rgba(56, 189, 248, 0.22);
 }
 
 .inner-left {
-    width: 25%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  width: 25%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .innerright {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0 0 0 0.2rem;
-
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0 0 0.2rem;
 }
 
 .dot {
-    width: 0.5rem;
-    height: 0.5rem;
-    border-radius: 50%;
-    background-color: #00ff5e;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #00ff5e;
 }
 
 .inner-status-text {
-    width: 50%;
-    height: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #ffffff;
+  width: 50%;
+  height: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
 }
 
 .shelfs {
-    width: 100%;
-    height: 93vh;
-    /* background-color: #ffffff; */
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+  width: 100%;
+  height: 93vh;
+  /* background-color: #ffffff; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 .firstshelf {
-    width: 60%;
-    height: 8rem;
-    border-radius: 1rem;
-    border: 2px solid #303742;
-    background-color: #1e293b;
-    padding: 1rem;
+  width: 60%;
+  height: 8rem;
+  border-radius: 1rem;
+  border: 2px solid #303742;
+  background-color: #1e293b;
+  padding: 1rem;
 }
 
-
-
 .innertop {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    width: 100%;
-    height: 20%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  height: 20%;
 }
 
 .icon {
-    margin: 0 1rem 0 0;
+  margin: 0 1rem 0 0;
 }
 
 .shelfname1 {
-    font-size: 0.95rem;
-    font-weight: 400;
-    opacity: 0.5;
-    color: #FFFFFF;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  font-size: 0.95rem;
+  font-weight: 400;
+  opacity: 0.5;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .topleft {
-    display: flex;
-    align-items: center;
-    justify-self: flex-start;
-    width: 100%;
-    height: 100%;
-    color: #ffffff;
-
+  display: flex;
+  align-items: center;
+  justify-self: flex-start;
+  width: 100%;
+  height: 100%;
+  color: #ffffff;
 }
 
 .item-count {
-    margin: 0 0.4rem 0 0;
+  margin: 0 0.4rem 0 0;
 }
 
 .innerbottom {
-    width: 100%;
-    height: 80%;
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
+  width: 100%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
 }
 
 .leftcorner {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
 }
 
 .bottom-left {
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    margin: 0.3rem 0 0 0;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  margin: 0.3rem 0 0 0;
 }
 
-
 .bottom-left h6 {
-    color: #ffffff;
-    opacity: 0.5;
-    font-size: 0.75rem;
-
+  color: #ffffff;
+  opacity: 0.5;
+  font-size: 0.75rem;
 }
 
 .rightcorner {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
 }
 
 .status-of-stock-ok {
-    width: 4rem;
-    height: 2rem;
-    background-color: #1c994a;
-    border-radius: 1rem;
-    opacity: 0.6;
-    display: none;
-    justify-content: center;
-    align-items: center;
-
+  width: 4rem;
+  height: 2rem;
+  background-color: #1c994a;
+  border-radius: 1rem;
+  opacity: 0.6;
+  display: none;
+  justify-content: center;
+  align-items: center;
 }
 
 .tickmark {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    opacity: 2;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 2;
 }
 
 .ok-word {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    color: #00ff5e;
-
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  color: #00ff5e;
 }
 
 .status-of-stock-low {
-    width: 8rem;
-    height: 2rem;
-    background-color: #6b2b2b;
-    border-radius: 2rem;
-    border: 2px solid red;
-    margin: 0.5rem;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
+  width: 8rem;
+  height: 2rem;
+  background-color: #6b2b2b;
+  border-radius: 2rem;
+  border: 2px solid red;
+  margin: 0.5rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
 }
 
 .warning {
-    width: 30%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
+  width: 30%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .low-word {
-    color: red;
-    width: 70%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0 0.3rem 0 0;
+  color: red;
+  width: 70%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0.3rem 0 0;
 }
 
 .secondshelf {
-    width: 60%;
-    height: 8rem;
-    border-radius: 1rem;
-    border: 2px solid #303742;
-    background-color: #1e293b;
-    padding: 1rem;
-    margin: 1.5rem 0 0 0;
+  width: 60%;
+  height: 8rem;
+  border-radius: 1rem;
+  border: 2px solid #303742;
+  background-color: #1e293b;
+  padding: 1rem;
+  margin: 1.5rem 0 0 0;
 }
 
 .inntertop1 {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    width: 100%;
-    height: 20%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  height: 20%;
 }
 
 .shelfnumnber {
-    font-size: 0.95rem;
-    font-weight: 400;
-    opacity: 0.5;
-    color: #FFFFFF;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  font-size: 0.95rem;
+  font-weight: 400;
+  opacity: 0.5;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .innerbottom1 {
-    width: 100%;
-    height: 80%;
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
+  width: 100%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
 }
 
 .leftcorner1 {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
 }
 
 .topleft1 {
-    display: flex;
-    align-items: center;
-    justify-self: flex-start;
-    width: 100%;
-    height: 100%;
-    color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-self: flex-start;
+  width: 100%;
+  height: 100%;
+  color: #ffffff;
 }
 
 .items1 {
-    margin: 0 0.4rem 0 0;
+  margin: 0 0.4rem 0 0;
 }
 
 .bottomleft1 {
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    margin: 0.3rem 0 0 0;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  margin: 0.3rem 0 0 0;
 }
 
 .bottomleft1 h6 {
-    color: #ffffff;
-    opacity: 0.5;
-    font-size: 0.75rem;
+  color: #ffffff;
+  opacity: 0.5;
+  font-size: 0.75rem;
 }
 
 .rightcorner1 {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
 }
 
 .status-of-stock-ok1 {
-    width: 4rem;
-    height: 2rem;
-    background-color: #1c994a;
-    border-radius: 1rem;
-    opacity: 0.6;
-    display: none;
-    justify-content: center;
-    align-items: center;
+  width: 4rem;
+  height: 2rem;
+  background-color: #1c994a;
+  border-radius: 1rem;
+  opacity: 0.6;
+  display: none;
+  justify-content: center;
+  align-items: center;
 }
 
 .tickmark1 {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    opacity: 2;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 2;
 }
 
 .ok-word1 {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    color: #00ff5e;
-
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  color: #00ff5e;
 }
 
 .status-of-stock-low1 {
-    width: 8rem;
-    height: 2rem;
-    background-color: #6b2b2b;
-    border-radius: 2rem;
-    border: 2px solid red;
-    margin: 0.5rem;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
+  width: 8rem;
+  height: 2rem;
+  background-color: #6b2b2b;
+  border-radius: 2rem;
+  border: 2px solid red;
+  margin: 0.5rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
 }
 
 .warning1 {
-    width: 30%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  width: 30%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .low-word1 {
-    color: red;
-    width: 70%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0 0.3rem 0 0;
+  color: red;
+  width: 70%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0.3rem 0 0;
 }
 
 .thiredshelf {
-    width: 60%;
-    height: 8rem;
-    border-radius: 1rem;
-    border: 2px solid #303742;
-    background-color: #1e293b;
-    padding: 1rem;
-    margin: 1.5rem 0 0 0;
+  width: 60%;
+  height: 8rem;
+  border-radius: 1rem;
+  border: 2px solid #303742;
+  background-color: #1e293b;
+  padding: 1rem;
+  margin: 1.5rem 0 0 0;
 }
 
 .inntertop2 {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    width: 100%;
-    height: 20%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  height: 20%;
 }
 
 .shelfnumnber2 {
-    font-size: 0.95rem;
-    font-weight: 400;
-    opacity: 0.5;
-    color: #FFFFFF;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  font-size: 0.95rem;
+  font-weight: 400;
+  opacity: 0.5;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .innerbottom2 {
-    width: 100%;
-    height: 80%;
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
+  width: 100%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
 }
 
 .leftcorner2 {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
 }
 
 .topleft2 {
-    display: flex;
-    align-items: center;
-    justify-self: flex-start;
-    width: 100%;
-    height: 100%;
-    color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-self: flex-start;
+  width: 100%;
+  height: 100%;
+  color: #ffffff;
 }
 
 .items2 {
-    margin: 0 0.4rem 0 0;
+  margin: 0 0.4rem 0 0;
 }
 
 .bottomleft2 {
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    margin: 0.3rem 0 0 0;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  margin: 0.3rem 0 0 0;
 }
 
 .bottomleft2 h6 {
-    color: #ffffff;
-    opacity: 0.5;
-    font-size: 0.75rem;
+  color: #ffffff;
+  opacity: 0.5;
+  font-size: 0.75rem;
 }
 
 .rightcorner2 {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
 }
 
 .status-of-stock-ok2 {
-    width: 4rem;
-    height: 2rem;
-    background-color: #1c994a;
-    border-radius: 1rem;
-    opacity: 0.6;
-    display: none;
-    justify-content: center;
-    align-items: center;
+  width: 4rem;
+  height: 2rem;
+  background-color: #1c994a;
+  border-radius: 1rem;
+  opacity: 0.6;
+  display: none;
+  justify-content: center;
+  align-items: center;
 }
 
 .tickmark2 {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    opacity: 2;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 2;
 }
 
 .ok-word2 {
-    width: 50%;
-    height: 100%;
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    color: #00ff5e;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  color: #00ff5e;
 }
 
 .status-of-stock-low2 {
-    width: 8rem;
-    height: 2rem;
-    background-color: #6b2b2b;
-    border-radius: 2rem;
-    border: 2px solid red;
-    margin: 0.5rem;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
+  width: 8rem;
+  height: 2rem;
+  background-color: #6b2b2b;
+  border-radius: 2rem;
+  border: 2px solid red;
+  margin: 0.5rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
 }
 
 .warning2 {
-    width: 30%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  width: 30%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .low-word2 {
-    color: red;
-    width: 70%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0 0.3rem 0 0;
+  color: red;
+  width: 70%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0.3rem 0 0;
 }
 
 .modal-overlay {
-    position: fixed;
-    top: 0;
-    bottom: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(11, 15, 25, 0.8);
-    backdrop-filter: blur(4px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 1000;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11, 15, 25, 0.8);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
 }
 
 .modal-box {
-    background: #1e293b;
-    border: 1px solid #334155;
-    border-radius: 12px;
-    padding: 24px;
-    width: 320px;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
-    color: #fbfafc;
-    font-family: 'Inter', sans-serif;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+  width: 320px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+  color: #fbfafc;
+  font-family: "Inter", sans-serif;
 }
 
 .modal-box h3 {
-    margin: 0 0 6px;
-    font-size: 18px;
+  margin: 0 0 6px;
+  font-size: 18px;
 }
 
 .modal-box p {
-    margin: 0 0 16px;
-    font-size: 13px;
-    color: #94a3b8;
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: #94a3b8;
 }
 
 .modal-box input {
-    width: 100%;
-    padding: 10px 12px;
-    border-radius: 8px;
-    border: 1px solid #475569;
-    background: #0f172a;
-    color: #f8fafc;
-    font-size: 14px;
-    box-sizing: border-box;
-    outline: none;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
 }
 
 .modal-box input:focus {
-    border-color: #38bdf8;
+  border-color: #38bdf8;
 }
 
 .modal-error {
-    color: #f87171 !important;
-    font-size: 12px !important;
-    margin-top: 8px !important;
-    margin-bottom: 0 !important;
+  color: #f87171 !important;
+  font-size: 12px !important;
+  margin-top: 8px !important;
+  margin-bottom: 0 !important;
 }
 
 .modal-action {
-    display: flex;
-    justify-content: flex-end;
-    gap: 10px;
-    margin-top: 18px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
 }
 
 .btn-cancel,
 .btn-submit {
-    padding: 8px 14px;
-    border-radius: 8px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
 }
 
 .btn-cancel {
-    background: #334155;
-    color: #cbd5e1;
+  background: #334155;
+  color: #cbd5e1;
 }
 
 .btn-submit {
-    background: #0ea5e9;
-    color: #ffffff;
+  background: #0ea5e9;
+  color: #ffffff;
 }
-
