@@ -5,6 +5,16 @@ const offline = document.querySelector(".connextion-status-offline");
 const trendup = document.querySelector(".trendup");
 const trendown = document.querySelector(".trendown");
 
+const inputbox = document.querySelector("#inputbox");
+const savebutton = document.querySelector(".save-button-firstbox-secondrow");
+
+//first shelf 1
+
+savebutton.addEventListener("click", function () {
+  const value = inputbox.value.trim();
+  if (value > 0) client.publish("smartrack/shelf1", value, { retain: true });
+});
+
 client.on("connect", function () {
   online.style.display = "flex";
   offline.style.display = "none";
