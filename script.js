@@ -25,7 +25,7 @@ cancelBtn.addEventListener("click", function () {
 function checkpassword() {
     if (passwordInput.value === MANNAGER_PASSWORD) {
         passwordModal.style.display = "none";
-        window.location.href = "manager.html";
+        window.location.href = "ManagerPage/manager.html";
     } else {
         passwordError.style.display = "block";
         passwordInput.value = "";

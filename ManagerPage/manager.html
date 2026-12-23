@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Managers Window</title>
+    <link rel="stylesheet" href="manager_style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2338bdf8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='2' width='20' height='8' rx='2' ry='2' fill='%230f172a'/%3E%3Crect x='2' y='14' width='20' height='8' rx='2' ry='2' fill='%230f172a'/%3E%3Cline x1='6' y1='6' x2='6.01' y2='6'/%3E%3Cline x1='6' y1='18' x2='6.01' y2='18'/%3E%3C/svg%3E">
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="left">
+            <svg class="Server" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="3" width="16" height="6" rx="2"></rect>
+                <rect x="4" y="9" width="16" height="6" rx="2"></rect>
+                <line x1="8" y1="6" x2="8.01" y2="6"></line>
+                <line x1="16" y1="6" x2="16.01" y2="6"></line>
+                <line x1="8" y1="12" x2="8.01" y2="12"></line>
+                <line x1="16" y1="12" x2="16.01" y2="12"></line>
+                <line x1="12" y1="15" x2="12" y2="18"></line>
+                <circle cx="12" cy="20" r="2"></circle>
+                <line x1="4" y1="20" x2="10" y2="20"></line>
+                <line x1="14" y1="20" x2="20" y2="20"></line>
+            </svg>
+            <div class="name">
+                <h3>ESP32 Smart Rack</h3>
+                <div class="subtitel">
+                    <h5>Manager View</h5>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div id="manager-btn" class="nav-manager-btn">
+                <div class="icon1">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#eab308" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                </div>
+                <div class="text">
+                    Locked/Secured
+                </div>
+            </div>
+
+            <div class="connextion-status-online">
+                <div class="inner-left">
+
+                    <div class="dot">
+
+                    </div>
+                </div>
+                <div class="innerright">
+                    <div class="inner-status-text">
+                        <h6>LIVE</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="connextion-status-offline">
+                <div class="inner-left1">
+                    <div class="dot2">
+
+                    </div>
+                </div>
+                <div class="innerright1">
+                    <div class="inner-status-text1">
+                        <h6>OFFLINE</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="firstrow">
+        <div class="firstbox">
+            <div class="top">
+                <div class="left2">
+                    <div class="iconoftotal">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z">
+                            </path>
+                            <path d="m3.3 7 8.7 5 8.7-5"></path>
+                            <path d="M12 22V12"></path>
+                            <path d="m7.5 4.27 9 5.15"></path>
+                        </svg>
+                    </div>
+                    <div class="totaltext">
+                        <h4>Total Items</h4>
+                    </div>
+                </div>
+                <div class="right2">
+                    <div class="trendup">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16c016" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                            <polyline points="16 7 22 7 22 13"></polyline>
+                        </svg>
+                    </div>
+                    <div class="trendown">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 17 13.5 8.5 8.5 13.5 2 7"></polyline>
+                            <polyline points="16 17 22 17 22 11"></polyline>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-firstbox">
+                <h2>122</h2>
+            </div>
+        </div>
+        <div class="secondbox">
+            <div class="top2">
+                <div class="left-second-shelf">
+                    <div class="icon-secondbox">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ff0000" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z">
+                            </path>
+                            <line x1="12" y1="9" x2="12" y2="13"></line>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg>
+                    </div>
+                    <div class="text-secondbox">
+                        <h4>Low Stock Alerts</h4>
+                    </div>
+                </div>
+                <div class="right-secondbox">
+                    <div class="dot-secondbox">
+
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-secondbox">
+                <h2>1</h2>
+            </div>
+        </div>
+        <div class="thiredbox">
+            <div class="top-thiredbox">
+                <div class="left-thiredbox">
+                    <div class="icon-thiredbox">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00ff00" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="m9 12 2 2 4-4"></path>
+                        </svg>
+                    </div>
+                    <div class="text-thiredbox">
+                        <h4>Active-Shelves</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-thiredbox">
+                <h2>3</h2>
+                <h2>/</h2>
+                <h2>3</h2>
+            </div>
+        </div>
+    </div>
+    <div class="secondrow">
+        <div class="firstbox-secondrow">
+            <div class="left-firstbox-secondrow">
+
+            </div>
+            <div class="right-firstbox-secondrow">
+                <div class="settings">
+                    <div class="top5">
+                        <div class="heading">
+                            <h5>Grams per item</h5>
+                        </div>
+                    </div>
+                    <div class="middle-firstbox-secondrow">
+                        <div class="inputbox-firstrow">
+                            <input type="text" placeholder="100g">
+                        </div>
+                        <div class="save-button-firstbox-secondrow-div">
+                            <button class="save-button-firstbox-secondrow">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="secondbox-secondrow">
+
+        </div>
+        <div class="thiredbox-secondrow">
+
+        </div>
+    </div>
+
+
+    <script src="manager.js"></script>
+
+</body>
+
+</html>
