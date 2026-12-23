@@ -8,6 +8,12 @@ const trendown = document.querySelector(".trendown");
 const inputbox = document.querySelector("#inputbox");
 const savebutton = document.querySelector(".save-button-firstbox-secondrow");
 
+const inputbox2 = document.querySelector("#inputbox2");
+const savebutton2 = document.querySelector(".save-button-second-secondrow");
+
+const inputbox3 = document.querySelector("#inputbox3");
+const savebutton3 = document.querySelector(".save-button-thired-secondrow");
+
 //first shelf 1
 
 savebutton.addEventListener("click", function () {
@@ -15,12 +21,27 @@ savebutton.addEventListener("click", function () {
   if (value > 0) client.publish("smartrack/shelf1", value, { retain: true });
 });
 
+savebutton2.addEventListener("click", function () {
+  const value = inputbox2.value.trim();
+  if (value > 0) client.publish("smartrack/shelf2", value, { retain: true });
+});
+
+savebutton3.addEventListener("click", function () {
+  const value = inputbox3.value.trim();
+  if (value > 0) client.publish("smartrack/shelf3", value, { retain: true });
+});
+
 client.on("connect", function () {
   online.style.display = "flex";
   offline.style.display = "none";
+  //grams
   client.subscribe("smartrack_prem/shelf1");
   client.subscribe("smartrack_prem/shelf2");
   client.subscribe("smartrack_prem/shelf3");
+  //items
+  client.subscribe("smarttrack/shelf/item1");
+  client.subscribe("smarttrack/shelf/item2");
+  client.subscribe("smarttrack/shelf/item3");
 });
 
 client.on("close", function () {
@@ -38,35 +59,43 @@ client.on("message", function (topic, payload) {
   let msg = Number(payload.toString());
 
   if (topic === "smartrack_prem/shelf1") {
+    document.getElementById("Grams-firstbox-secondrow").innerText = msg + " g";
+  }
+  if (topic === "smartrack_prem/shelf2") {
+    document.getElementById("Grams-second-secondrow").innerText = msg + " g";
+  }
+  if (topic === "smartrack_prem/shelf3") {
+    document.getElementById("Grams-thired-secondrow").innerText = msg + " g";
+  }
+  if (topic === "smarttrack/shelf/item1") {
+    document.getElementById("Items1").innerText = msg;
     shelf1 = msg;
-    document.getElementById("Grams-firstbox-secondrow").innerText = msg;
-    if (msg <= 100) {
+    if (shelf1 <= 3) {
       document.getElementById("Instock").style.display = "none";
       document.getElementById("lowstock22").style.display = "flex";
-    } else if (msg <= 500 && msg > 100) {
+    } else {
       document.getElementById("Instock").style.display = "flex";
       document.getElementById("lowstock22").style.display = "none";
     }
   }
-  if (topic === "smartrack_prem/shelf2") {
-    document.getElementById("Grams-second-secondrow").innerText = msg;
+  if (topic === "smarttrack/shelf/item2") {
+    document.getElementById("Items2").innerText = msg;
     shelf2 = msg;
-    if (msg <= 100) {
+    if (shelf2 <= 3) {
       document.getElementById("Instock2").style.display = "none";
       document.getElementById("lowstock2").style.display = "flex";
-    } else if (msg <= 500 && msg > 100) {
+    } else {
       document.getElementById("Instock2").style.display = "flex";
       document.getElementById("lowstock2").style.display = "none";
     }
   }
-  if (topic === "smartrack_prem/shelf3") {
+  if (topic === "smarttrack/shelf/item3") {
+    document.getElementById("Iteam3").innerText = msg;
     shelf3 = msg;
-    document.getElementById("Grams-thired-secondrow").innerText = msg;
-
-    if (msg <= 100) {
+    if (shelf3 <= 3) {
       document.getElementById("Instock3").style.display = "none";
       document.getElementById("lowstock3").style.display = "flex";
-    } else if (msg <= 500 && msg > 100) {
+    } else {
       document.getElementById("Instock3").style.display = "flex";
       document.getElementById("lowstock3").style.display = "none";
     }
@@ -83,28 +112,21 @@ client.on("message", function (topic, payload) {
     trendup.style.display = "none";
   }
 
-  let low_alert1 = 0;
-  let low_alert2 = 0;
-  let low_alert3 = 0;
-  let low_alert_total;
+  let low_alert_total = 0;
 
-  if (shelf1 <= 100) {
-    low_alert1++;
+  if (shelf1 <= 3) {
+    low_alert_total++;
   }
 
-  if (shelf2 <= 100) {
-    low_alert2++;
+  if (shelf2 <= 3) {
+    low_alert_total++;
   }
-  if (shelf3 <= 100) {
-    low_alert3++;
+  if (shelf3 <= 3) {
+    low_alert_total++;
   }
-
-  low_alert_total = low_alert1 + low_alert2 + low_alert3;
 
   document.getElementById("alerts_num").innerText = low_alert_total;
 
-  low_alert1 = 0;
-  low_alert2 = 0;
-  low_alert3 = 0;
+  low_alert_total = 0;
   lastcount = totalitems;
 });
