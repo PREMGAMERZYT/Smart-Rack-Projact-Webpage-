@@ -59,6 +59,7 @@ let shelf3 = 0;
 
 let lastcount = 0;
 
+
 client.on("message", function (topic, payload) {
   let msg = Number(payload.toString());
 
@@ -97,7 +98,7 @@ client.on("message", function (topic, payload) {
     } else {
       document.getElementById("Instock2").style.display = "flex";
       document.getElementById("lowstock2").style.display = "none";
-     shelf2_bg.style.backgroundColor = "#1e293b";
+      shelf2_bg.style.backgroundColor = "#1e293b";
       shelf2_bg.style.border = "2px solid #303742";
     }
   }

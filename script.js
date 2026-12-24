@@ -43,9 +43,6 @@ passwordInput.addEventListener("keypress", function (e) {
 client.on("connect", function () {
   online.style.display = "flex";
   offline.style.display = "none";
-  client.subscribe("smartrack_prem/shelf1");
-  client.subscribe("smartrack_prem/shelf2");
-  client.subscribe("smartrack_prem/shelf3");
   //itenms
   client.subscribe("smarttrack/shelf/item1");
   client.subscribe("smarttrack/shelf/item2");
@@ -57,8 +54,29 @@ client.on("close", function () {
   offline.style.display = "flex";
 });
 
+let alertsent = {
+  shelf1: false,
+  shelf2: false,
+  shelf3: false,
+};
+
+function sendPhonenoti(shelfName, count) {
+  const BOT_TOKEN = "9035069818:AAFHRVvMkhAVa9doOU4JH-nhA63X_G20p5g";
+  const CHAT_ID = "-1005619234515";
+  const text = encodeURIComponent(
+    `⚠️ Smart Rack Low Stock Alert!\n${shelfName} is LOW. Only ${count} items left.`,
+  );
+
+  fetch(
+    `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${text}`,
+  )
+    .then((res) => console.log("Telegram status:", res.status))
+    .catch((err) => console.error("Telegram error:", err));
+}
+
 client.on("message", function (topic, payload) {
-  let msg = payload.toString();
+  let msg = Number(payload.toString().trim());
+  if (isNaN(msg)) return;
 
   if (topic === "smarttrack/shelf/item1") {
     document.getElementById("item-countq").innerText = msg;
@@ -68,16 +86,16 @@ client.on("message", function (topic, payload) {
       document.getElementById("status-of-stock-ok").style.display = "none";
       document.getElementById("status-of-stock-low").style.display = "flex";
       document.getElementById("firstshelf").style.border = "2px solid red";
-    } else if (msg >= 5 && msg <= 10) {
-      document.getElementById("Status-of-stock").innerText = "Normal";
-      document.getElementById("status-of-stock-ok").style.display = "flex";
-      document.getElementById("status-of-stock-low").style.display = "none";
-      document.getElementById("firstshelf").style.border = "2px solid #303742";
+      if (!alertsent.shelf1) {
+        sendPhonenoti("Shelf 1", msg);
+        alertsent.shelf1 = true;
+      }
     } else {
       document.getElementById("Status-of-stock").innerText = "Full";
       document.getElementById("status-of-stock-low").style.display = "none";
       document.getElementById("status-of-stock-ok").style.display = "flex";
       document.getElementById("firstshelf").style.border = "2px solid #303742";
+      alertsent.shelf1 = false;
     }
   }
   if (topic === "smarttrack/shelf/item2") {
@@ -87,16 +105,16 @@ client.on("message", function (topic, payload) {
       document.getElementById("status-of-stock-ok1").style.display = "none";
       document.getElementById("status-of-stock-low1").style.display = "flex";
       document.getElementById("secondshelf").style.border = "2px solid red";
-    } else if (msg >= 5 && msg <= 10) {
-      document.getElementById("low-status").innerText = "Normal";
-      document.getElementById("status-of-stock-ok1").style.display = "flex";
-      document.getElementById("status-of-stock-low1").style.display = "none";
-      document.getElementById("secondshelf").style.border = "2px solid #303742";
+      if (!alertsent.shelf2) {
+        sendPhonenoti("Shelf 2", msg);
+        alertsent.shelf2 = true;
+      }
     } else {
       document.getElementById("low-status").innerText = "Full";
       document.getElementById("status-of-stock-low1").style.display = "none";
       document.getElementById("status-of-stock-ok1").style.display = "flex";
       document.getElementById("secondshelf").style.border = "2px solid #303742";
+      alertsent.shelf2 = false;
     }
   }
 
@@ -107,16 +125,16 @@ client.on("message", function (topic, payload) {
       document.getElementById("status-of-stock-ok2").style.display = "none";
       document.getElementById("status-of-stock-low2").style.display = "flex";
       document.getElementById("thiredshelf").style.border = "2px solid red";
-    } else if (msg >= 5 && msg <= 10) {
-      document.getElementById("low-status2").innerText = "Normal";
-      document.getElementById("status-of-stock-ok2").style.display = "flex";
-      document.getElementById("status-of-stock-low2").style.display = "none";
-      document.getElementById("thiredshelf").style.border = "2px solid #303742";
+      if (!alertsent.shelf3) {
+        sendPhonenoti("Shelf 3", msg);
+        alertsent.shelf3 = true;
+      }
     } else {
       document.getElementById("low-status2").innerText = "Full";
       document.getElementById("status-of-stock-low2").style.display = "none";
       document.getElementById("status-of-stock-ok2").style.display = "flex";
       document.getElementById("thiredshelf").style.border = "2px solid #303742";
+      alertsent.shelf3 = false;
     }
   }
 });
