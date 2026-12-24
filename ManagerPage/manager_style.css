@@ -364,7 +364,6 @@ html {
 .firstbox-secondrow {
   width: 25%;
   height: 15rem;
-  border: 2px solid pink;
   background-color: #1e293b;
   border-radius: 0.75rem;
   border: 2px solid #303742;
@@ -574,7 +573,6 @@ html {
 .secondbox-secondrow {
   width: 25%;
   height: 15rem;
-  border: 2px solid pink;
   background-color: #1e293b;
   border-radius: 0.75rem;
   border: 2px solid #303742;

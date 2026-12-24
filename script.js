@@ -46,6 +46,10 @@ client.on("connect", function () {
   client.subscribe("smartrack_prem/shelf1");
   client.subscribe("smartrack_prem/shelf2");
   client.subscribe("smartrack_prem/shelf3");
+  //itenms
+  client.subscribe("smarttrack/shelf/item1");
+  client.subscribe("smarttrack/shelf/item2");
+  client.subscribe("smarttrack/shelf/item3");
 });
 
 client.on("close", function () {
@@ -56,15 +60,15 @@ client.on("close", function () {
 client.on("message", function (topic, payload) {
   let msg = payload.toString();
 
-  if (topic === "smartrack_prem/shelf1") {
+  if (topic === "smarttrack/shelf/item1") {
     document.getElementById("item-countq").innerText = msg;
 
-    if (msg <= 100) {
+    if (msg <= 4) {
       document.getElementById("Status-of-stock").innerText = "LOW";
       document.getElementById("status-of-stock-ok").style.display = "none";
       document.getElementById("status-of-stock-low").style.display = "flex";
       document.getElementById("firstshelf").style.border = "2px solid red";
-    } else if (msg <= 400 && msg > 100) {
+    } else if (msg >= 5 && msg <= 10) {
       document.getElementById("Status-of-stock").innerText = "Normal";
       document.getElementById("status-of-stock-ok").style.display = "flex";
       document.getElementById("status-of-stock-low").style.display = "none";
@@ -76,14 +80,14 @@ client.on("message", function (topic, payload) {
       document.getElementById("firstshelf").style.border = "2px solid #303742";
     }
   }
-  if (topic === "smartrack_prem/shelf2") {
+  if (topic === "smarttrack/shelf/item2") {
     document.getElementById("items1").innerText = msg;
-    if (msg <= 100) {
+    if (msg <= 4) {
       document.getElementById("low-status").innerText = "LOW";
       document.getElementById("status-of-stock-ok1").style.display = "none";
       document.getElementById("status-of-stock-low1").style.display = "flex";
       document.getElementById("secondshelf").style.border = "2px solid red";
-    } else if (msg <= 400 && msg > 100) {
+    } else if (msg >= 5 && msg <= 10) {
       document.getElementById("low-status").innerText = "Normal";
       document.getElementById("status-of-stock-ok1").style.display = "flex";
       document.getElementById("status-of-stock-low1").style.display = "none";
@@ -91,19 +95,19 @@ client.on("message", function (topic, payload) {
     } else {
       document.getElementById("low-status").innerText = "Full";
       document.getElementById("status-of-stock-low1").style.display = "none";
-      document.getElementById("status-of-stock-ok").style.display = "flex";
+      document.getElementById("status-of-stock-ok1").style.display = "flex";
       document.getElementById("secondshelf").style.border = "2px solid #303742";
     }
   }
 
-  if (topic === "smartrack_prem/shelf3") {
+  if (topic === "smarttrack/shelf/item3") {
     document.getElementById("items2").innerText = msg;
-    if (msg <= 100) {
+    if (msg <= 4) {
       document.getElementById("low-status2").innerText = "LOW";
       document.getElementById("status-of-stock-ok2").style.display = "none";
       document.getElementById("status-of-stock-low2").style.display = "flex";
       document.getElementById("thiredshelf").style.border = "2px solid red";
-    } else if (msg <= 400 && msg > 100) {
+    } else if (msg >= 5 && msg <= 10) {
       document.getElementById("low-status2").innerText = "Normal";
       document.getElementById("status-of-stock-ok2").style.display = "flex";
       document.getElementById("status-of-stock-low2").style.display = "none";

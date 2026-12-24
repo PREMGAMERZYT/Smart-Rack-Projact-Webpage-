@@ -14,6 +14,10 @@ const savebutton2 = document.querySelector(".save-button-second-secondrow");
 const inputbox3 = document.querySelector("#inputbox3");
 const savebutton3 = document.querySelector(".save-button-thired-secondrow");
 
+const shelf1_bg = document.querySelector(".firstbox-secondrow");
+const shelf2_bg = document.querySelector(".secondbox-secondrow");
+const shelf3_bg = document.querySelector(".thiredbox-secondrow");
+
 //first shelf 1
 
 savebutton.addEventListener("click", function () {
@@ -73,9 +77,13 @@ client.on("message", function (topic, payload) {
     if (shelf1 <= 3) {
       document.getElementById("Instock").style.display = "none";
       document.getElementById("lowstock22").style.display = "flex";
+      shelf1_bg.style.backgroundColor = "#4b1c23";
+      shelf1_bg.style.border = "2px solid red";
     } else {
       document.getElementById("Instock").style.display = "flex";
       document.getElementById("lowstock22").style.display = "none";
+      shelf1_bg.style.backgroundColor = "#1e293b";
+      shelf1_bg.style.border = "2px solid #303742";
     }
   }
   if (topic === "smarttrack/shelf/item2") {
@@ -84,9 +92,13 @@ client.on("message", function (topic, payload) {
     if (shelf2 <= 3) {
       document.getElementById("Instock2").style.display = "none";
       document.getElementById("lowstock2").style.display = "flex";
+      shelf2_bg.style.backgroundColor = "#4b1c23";
+      shelf2_bg.style.border = "2px solid red";
     } else {
       document.getElementById("Instock2").style.display = "flex";
       document.getElementById("lowstock2").style.display = "none";
+     shelf2_bg.style.backgroundColor = "#1e293b";
+      shelf2_bg.style.border = "2px solid #303742";
     }
   }
   if (topic === "smarttrack/shelf/item3") {
@@ -95,9 +107,13 @@ client.on("message", function (topic, payload) {
     if (shelf3 <= 3) {
       document.getElementById("Instock3").style.display = "none";
       document.getElementById("lowstock3").style.display = "flex";
+      shelf3_bg.style.backgroundColor = "#4b1c23";
+      shelf3_bg.style.border = "2px solid red";
     } else {
       document.getElementById("Instock3").style.display = "flex";
       document.getElementById("lowstock3").style.display = "none";
+      shelf3_bg.style.backgroundColor = "#1e293b";
+      shelf3_bg.style.border = "2px solid #303742";
     }
   }
 
