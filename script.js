@@ -61,17 +61,23 @@ let alertsent = {
 };
 
 function sendPhonenoti(shelfName, count) {
-  const BOT_TOKEN = "9035069818:AAFHRVvMkhAVa9doOU4JH-nhA63X_G20p5g";
-  const CHAT_ID = "-1005619234515";
-  const text = encodeURIComponent(
-    `⚠️ Smart Rack Low Stock Alert!\n${shelfName} is LOW. Only ${count} items left.`,
-  );
+  const token = "9035069818:AAFHRVvMkhAVa9doOU4JH-nhA63X_G20p5g";
+  const chatId = "-1005619234515";
+
+  const text =
+    `━━━━━━━━━━━━━━━━━━\n` +
+    `🚨 <b>SMART RACK ALERT</b>\n` +
+    `━━━━━━━━━━━━━━━━━━\n\n` +
+    `📍 <b>Location:</b> ${shelfName}\n` +
+    `📦 <b>Remaining:</b> <code>${count} items</code>\n` +
+    `⚠️ <b>Status:</b> <b>LOW STOCK</b>\n\n` +
+    `<i>Please restock this shelf soon.</i>`;
+
+  const message = encodeURIComponent(text);
 
   fetch(
-    `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${text}`,
-  )
-    .then((res) => console.log("Telegram status:", res.status))
-    .catch((err) => console.error("Telegram error:", err));
+    `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chatId}&parse_mode=HTML&text=${message}`
+  ).catch((err) => console.log("Telegram error:", err));
 }
 
 client.on("message", function (topic, payload) {
