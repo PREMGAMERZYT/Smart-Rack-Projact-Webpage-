@@ -59,7 +59,6 @@ let shelf3 = 0;
 
 let lastcount = 0;
 
-
 client.on("message", function (topic, payload) {
   let msg = Number(payload.toString());
 
