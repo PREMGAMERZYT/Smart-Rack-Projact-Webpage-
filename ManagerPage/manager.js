@@ -20,6 +20,27 @@ const shelf3_bg = document.querySelector(".thiredbox-secondrow");
 
 //first shelf 1
 
+let esp32timer = null;
+
+function showEspOnline() {
+  online.style.display = "flex";
+  offline.style.display = "none";
+}
+
+function showEspOffline() {
+  online.style.display = "none";
+  offline.style.display = "flex";
+}
+
+function esp32IsAlive() {
+  showEspOnline();
+
+  clearTimeout(esp32timer);
+  esp32timer = setTimeout(() => {
+    showEspOffline();
+  }, 4000);
+}
+
 savebutton.addEventListener("click", function () {
   const value = inputbox.value.trim();
   if (value > 0) client.publish("smartrack/shelf1", value, { retain: true });
@@ -36,8 +57,7 @@ savebutton3.addEventListener("click", function () {
 });
 
 client.on("connect", function () {
-  online.style.display = "flex";
-  offline.style.display = "none";
+  showEspOffline();
   //grams
   client.subscribe("smartrack_prem/shelf1");
   client.subscribe("smartrack_prem/shelf2");
@@ -60,6 +80,7 @@ let shelf3 = 0;
 let lastcount = 0;
 
 client.on("message", function (topic, payload) {
+  esp32IsAlive();
   let msg = Number(payload.toString());
 
   if (topic === "smartrack_prem/shelf1") {

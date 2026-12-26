@@ -11,6 +11,27 @@ const passwordError = document.getElementById("password-error");
 const cancelBtn = document.getElementById("cancel-modal-btn");
 const submitBtn = document.getElementById("submit-password-btn");
 
+let esp32timer = null;
+
+function showEspOnline() {
+  online.style.display = "flex";
+  offline.style.display = "none";
+}
+
+function showEspOffline() {
+  online.style.display = "none";
+  offline.style.display = "flex";
+}
+
+function esp32IsAlive() {
+  showEspOnline();
+
+  clearTimeout(esp32timer);
+  esp32timer = setTimeout(() => {
+    showEspOffline();
+  }, 4000);
+}
+
 managerBtn.addEventListener("click", function () {
   passwordModal.style.display = "flex";
   passwordInput.value = "";
@@ -41,8 +62,7 @@ passwordInput.addEventListener("keypress", function (e) {
 });
 
 client.on("connect", function () {
-  online.style.display = "flex";
-  offline.style.display = "none";
+  showEspOffline();
   //itenms
   client.subscribe("smarttrack/shelf/item1");
   client.subscribe("smarttrack/shelf/item2");
@@ -76,11 +96,12 @@ function sendPhonenoti(shelfName, count) {
   const message = encodeURIComponent(text);
 
   fetch(
-    `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chatId}&parse_mode=HTML&text=${message}`
+    `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chatId}&parse_mode=HTML&text=${message}`,
   ).catch((err) => console.log("Telegram error:", err));
 }
 
 client.on("message", function (topic, payload) {
+  esp32IsAlive();
   let msg = Number(payload.toString().trim());
   if (isNaN(msg)) return;
 
